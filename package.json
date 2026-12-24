@@ -25,15 +25,15 @@
     "@angular/ssr": "^22.3.2",
     "@tailwindcss/postcss": "^4.3.5",
     "angular-cli-ghpages": "^3.1.2",
-    "axios": "^1.21.1",
+    "axios": "^1.23.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.35",
     "psn-api": "^2.18.1",
     "rxjs": "~7.8.2",
     "tslib": "^2.9.1",
-    "zone.js": "~0.16.3"
+    "zone.js": "~0.16.4"
   },
   "devDependencies": {
     "@angular/build": "22.3.2",
@@ -42,7 +42,7 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/jasmine": "~6.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "istanbul-lib-instrument": "^6.0.3",
     "jasmine-core": "~6.3.0",
     "karma": "~6.4.4",
