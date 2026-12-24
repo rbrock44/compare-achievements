@@ -14,9 +14,9 @@ routes into it; wire them into `src/server.ts` instead.
 - Install: `npm install`
 - Run locally (Angular dev server): `npm start` (= `ng serve`)
 - Build: `npm run build` (= `ng build`, output to `dist/`)
-- Unit tests (Karma/Jasmine): `npm run test` (= `ng test`)
+- Unit tests (Vitest): `npm run test` (= `ng test`)
   - Run a single spec: `ng test --include='**/comparison.component.spec.ts'`
-  - Run tests matching a name: `ng test --include='**/*.spec.ts'` then filter with Jasmine's `fit`/`fdescribe` in the spec file
+  - Run tests matching a name: `ng test --include='**/*.spec.ts'` then filter with `it.only`/`describe.only` in the spec file
 - Manual build + publish to GitHub Pages: `npm run prod` (= `npm run deploy` + `gh-pages` package;
   run this locally from an up-to-date `master` if you need to publish outside of CI)
 

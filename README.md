@@ -30,7 +30,7 @@ This is a client side single-page Angular frontend created to help compare multi
 - Framework: `Angular 22`
 - Language: `TypeScript 6`
 - Styles: `Tailwind CSS 4`
-- Testing: `Karma 6`
+- Testing: `Vitest 5`
 - Runtime: `Node 24`
 - Deployment: `GitHub Pages`
 
@@ -56,13 +56,13 @@ Opens at `http://localhost:4200`.
 npm test
 ```
 
-Unit tests run with Karma.
+Unit tests run with Vitest.
 
 ### GitHub Actions
 
 - `deploy.yml`
     - Trigger: push to `master`
-    - Steps: installs dependencies, runs unit tests (`ng test --watch=false --browsers=ChromeHeadless`), writes `.env` with the Steam key, builds with `npm run deploy`, adds the `CNAME`, publishes `dist/compare-achievements/browser` to GitHub Pages
+    - Steps: installs dependencies, runs unit tests (`ng test --watch=false`), writes `.env` with the Steam key, builds with `npm run deploy`, adds the `CNAME`, publishes `dist/compare-achievements/browser` to GitHub Pages
     - Required secrets:
         - `STEAM_API_KEY`: Steam Web API key read by the server code
 
